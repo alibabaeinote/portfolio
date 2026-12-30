@@ -1,5 +1,6 @@
 {
   "paintings": [
+    { "src": "assets/paintings/painting-25.jpg", "title": "Raven" },
     { "src": "assets/paintings/painting-21.jpg", "title": "Bare Bones" },
     { "src": "assets/paintings/painting-22.jpg", "title": "Snarl" },
     { "src": "assets/paintings/painting-23.jpg", "title": "Hearsay" },
@@ -12,7 +13,6 @@
     { "src": "assets/paintings/painting-06.jpg", "title": "Unrest" },
     { "src": "assets/paintings/painting-07.jpg", "title": "Forever" },
     { "src": "assets/paintings/painting-08.jpg", "title": "Erased" },
-    { "src": "assets/paintings/painting-09.jpg", "title": "Vigil" },
     { "src": "assets/paintings/painting-10.jpg", "title": "Shelter" },
     { "src": "assets/paintings/painting-11.jpg", "title": "Caged" },
     { "src": "assets/paintings/painting-12.jpg", "title": "Never Die" },
